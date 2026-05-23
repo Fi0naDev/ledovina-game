@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🧊 Ledovina 3D</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://unpkg.com/three@0.163.0/build/three.module.js"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Title -->
+  <div id="blocker">
+    <div id="title-box">
+      <h1>LEDOVINA</h1>
+      <p class="sub">First-Person · Chapter 6 Concept</p>
+      <button id="start-btn">▶ START</button>
+      <p class="hint">WASD — move &nbsp;·&nbsp; Mouse — look &nbsp;·&nbsp; Space — thaw</p>
+      <small>Character by Vladimir, age 9</small>
+    </div>
+  </div>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div id="hearts"></div>
+    <div id="counter">❄ 0/3</div>
+    <div id="crosshair">+</div>
+    <div id="heat-icon" class="hidden">🔥</div>
+    <div id="thaw-prompt" class="hidden">Hold [SPACE] to thaw</div>
+    <div id="thaw-bar" class="hidden"><div id="thaw-fill"></div></div>
+  </div>
+
+  <!-- Frost flash -->
+  <div id="frost"></div>
+
+  <!-- Vignette -->
+  <div id="vignette"></div>
+
+  <!-- Pause -->
+  <div id="pause" class="hidden">🖱️ Click to resume</div>
+
+  <!-- Game Over -->
+  <div id="go-screen" class="hidden overlay">
+    <h1>YOU'VE BEEN FROZEN</h1>
+    <button id="retry-btn">↺ RETRY</button>
+  </div>
+
+  <!-- Victory -->
+  <div id="vic-screen" class="hidden overlay">
+    <h1>ESCAPED!</h1>
+    <p>Nice idea, Vladimir! 🧊</p>
+    <button id="again-btn">▶ PLAY AGAIN</button>
+  </div>
+
+  <footer>Fan-made prototype. Character concept by Vladimir (age 9). Not affiliated with Mob Entertainment or Poppy Playtime.</footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
